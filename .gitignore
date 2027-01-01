@@ -1,7 +1,13 @@
 # Dependencies
 node_modules
 
-# Build output
+# Next.js build output
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# Legacy build output
 dist
 dist-ssr
 *.local
@@ -18,4 +24,3 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-

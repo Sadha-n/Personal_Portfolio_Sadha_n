@@ -1,23 +1,25 @@
 # Sadha N — Developer Portfolio
 
-Personal software developer portfolio built with React.js, Vite, Framer Motion, Lucide React, React Icons, and Simple Icons.
+Personal portfolio showcasing Sadha N's software development work, technical skills, internship experience, and full-stack Java projects.
 
-## Tech Stack
+## Technical Skills Showcased
 
-- **Framework:** React 19 + Vite
-- **Animations:** Framer Motion (with `prefers-reduced-motion` support)
-- **Icons:** Simple Icons, React Icons, Lucide React
-- **Styling:** Modular CSS3 with custom design tokens
+- **Frontend:** HTML5, CSS3, JavaScript, React.js, Tailwind CSS
+- **Backend:** Java, Core Java, JDBC, Java Servlets, JSP, REST APIs
+- **Frameworks:** Hibernate, Spring, Spring Boot
+- **Database:** MySQL
+- **Development Tools:** Eclipse IDE, Visual Studio Code, MySQL Workbench, Apache Tomcat, Git, GitHub, Maven
+- **Core Concepts:** OOP, Collections Framework, MVC Architecture, DAO Design Pattern
+- **AI Tools:** ChatGPT, Gemini, Antigravity, NotebookLM
 
-## Sections
+## Portfolio Features
 
-- **Hero:** Introduction, professional portrait, resume download, and GitHub / LinkedIn links
-- **About:** Academic background and engineering focus
-- **Skills:** Categorized technical stack across Programming, Frontend, Backend, Frameworks, Database, Tools & Platforms, Core Concepts, and AI Tools
-- **Experience:** Software Development Internship at TAP Academy
-- **Projects:** Quick Bites (Customer & Vendor Dashboard repositories + screenshot showcase) and Fashion Store Web Application
-- **Education:** B.E. CSE (CGPA 8.88), PUC, and SSLC timeline
-- **Contact:** Direct email, phone, GitHub, and LinkedIn links
+- **Cinematic Canvas Hero:** Scroll-scrubbed 60-frame HTML5 Canvas portrait sequence powered by Framer Motion (`prefers-reduced-motion` supported)
+- **Editorial Storytelling:** Progressive narrative overlays bridging directly into the About section
+- **Interactive Skills Grid:** Category-filtered bento layout with branded technology icons
+- **Experience Timeline:** Software Development Internship at TAP Academy
+- **Featured Projects:** Quick Bites (with Customer App screenshot lightbox & Vendor Portal architecture preview) and Fashion Store Web Application
+- **Education & Contact:** Academic timeline, one-click email copy, resume download, and email composer
 
 ## Local Development
 
@@ -29,7 +31,7 @@ npm run dev
 ## Production Build
 
 ```bash
+npm run typecheck
 npm run build
-npm run preview
+npm run start
 ```
-
